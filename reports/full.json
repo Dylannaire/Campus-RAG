@@ -1,0 +1,3159 @@
+{
+  "corpus": "cc566cb2ef72c82266d9b56b644a85146716cda779787fb5dc16010834df0a95",
+  "local": {
+    "metrics": {
+      "Hit@1": 0.8,
+      "Hit@3": 0.9,
+      "Hit@6": 1.0,
+      "MRR@6": 0.8699999999999999,
+      "excerpt_hits": 17,
+      "blocked_unknown": 4,
+      "blocked_known": 0
+    },
+    "rows": [
+      {
+        "excerpt": "**相关原文 [5]**\n\n> 类别 外借 册数 外借 周期 续借 次数 续借 周期 预约 册数 权限教职工、计划内学生 无限册 30 天 无限次 30 天 无限册 借阅进修及访问人员 持所属单位审批表至服务台开通相应权限 借阅合作关系人员 持所属单位审批表至服务台开通相应权限 仅供阅览",
+        "blocked": false,
+        "id": "L01",
+        "question": "计划内学生借普通图书，借期是多久？",
+        "anchors": [
+          "计划内学生",
+          "30天"
+        ],
+        "source_required": null,
+        "rank": 5,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.181867
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.129085
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.126211
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.126063
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.125934
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.12263
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）逾期或被他人预约的图书以及“短期外借”图书不能办理续借。",
+        "blocked": false,
+        "id": "L02",
+        "question": "图书馆的短期外借书能借多少天？",
+        "anchors": [
+          "短期外借",
+          "7天"
+        ],
+        "source_required": null,
+        "rank": 2,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.309952
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.262704
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.215311
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.21069
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.162432
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 2,
+            "score": 0.137187
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）逾期或被他人预约的图书以及“短期外借”图书不能办理续借。",
+        "blocked": false,
+        "id": "L03",
+        "question": "借的书已经逾期，还能续借吗？",
+        "anchors": [
+          "逾期或被他人预约",
+          "不能办理续借"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.230471
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.162984
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.16292
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.112918
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 1,
+            "score": 0.099675
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 2,
+            "score": 0.091661
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [5]**\n\n> 第十四条 公寓楼内禁止下列行为\n> （四）在公寓楼内或寝室内吸烟。",
+        "blocked": false,
+        "id": "D01",
+        "question": "宿舍里可以吸烟吗？",
+        "anchors": [
+          "公寓楼内或寝室内吸烟"
+        ],
+        "source_required": null,
+        "rank": 5,
+        "hits": [
+          {
+            "source": "official/handbook2025_p112.txt",
+            "chunk": 3,
+            "score": 0.165593
+          },
+          {
+            "source": "official/handbook2025_p112.txt",
+            "chunk": 2,
+            "score": 0.120131
+          },
+          {
+            "source": "official/handbook2025_p169.txt",
+            "chunk": 3,
+            "score": 0.094533
+          },
+          {
+            "source": "official/handbook2025_p193.txt",
+            "chunk": 2,
+            "score": 0.081437
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.066763
+          },
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 2,
+            "score": 0.064157
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十四条 公寓楼内禁止下列行为\n> （五）使用违规电器（如电冰箱、洗衣机、电炉、热得快、电热壶、电吹风、电热杯、电热毯、取暖器、电磁炉等）。",
+        "blocked": false,
+        "id": "D02",
+        "question": "寝室冬天可以用电热毯吗？",
+        "anchors": [
+          "违规电器",
+          "电热毯"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 2,
+            "score": 0.199679
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 3,
+            "score": 0.119236
+          },
+          {
+            "source": "official/handbook2025_p164.txt",
+            "chunk": 1,
+            "score": 0.082621
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 1,
+            "score": 0.07296
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 2,
+            "score": 0.069508
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.060221
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 问题咨询-遇到问题，我应该怎么办",
+        "blocked": false,
+        "id": "T01",
+        "question": "本科生必修课挂科后原则上该怎么办？",
+        "anchors": [
+          "考核不合格的必修课程",
+          "必须重修"
+        ],
+        "source_required": null,
+        "rank": 2,
+        "hits": [
+          {
+            "source": "official/library.txt",
+            "chunk": 5,
+            "score": 0.108022
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 2,
+            "score": 0.104046
+          },
+          {
+            "source": "official/handbook2025_p012.txt",
+            "chunk": 1,
+            "score": 0.08209
+          },
+          {
+            "source": "official/handbook2025_p032.txt",
+            "chunk": 2,
+            "score": 0.079669
+          },
+          {
+            "source": "official/handbook2025_p043.txt",
+            "chunk": 1,
+            "score": 0.078457
+          },
+          {
+            "source": "official/handbook2025_p087.txt",
+            "chunk": 2,
+            "score": 0.076733
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 学生请假应事先提出书面申请，因病请假须附医院有关证明。请假在三天以内（含三天）的由班主任、班级辅导员或指导教师审批（在校外实习期间由带队老师审批），并报院（系）教务办公室备案；三天以上、一个月以内由学院主管教学的副院长审批；一个月以上的由学院主管教学的副院长签署",
+        "blocked": false,
+        "id": "T02",
+        "question": "本科生请两天假，谁来审批？",
+        "anchors": [
+          "三天以内",
+          "班主任"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p012.txt",
+            "chunk": 3,
+            "score": 0.131216
+          },
+          {
+            "source": "official/handbook2025_p008.txt",
+            "chunk": 2,
+            "score": 0.078689
+          },
+          {
+            "source": "official/handbook2025_p157.txt",
+            "chunk": 1,
+            "score": 0.075437
+          },
+          {
+            "source": "official/handbook2025_p116.txt",
+            "chunk": 3,
+            "score": 0.072094
+          },
+          {
+            "source": "official/handbook2025_p019.txt",
+            "chunk": 2,
+            "score": 0.06998
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.060483
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [2]**\n\n> 第三十一条 学生申请休学，经学校批准予以休学；或者学校认为应当休学的，需办理相应手续。学生休学只能在春、秋季学期正常教学周内申请，考试周和夏季学期不受理休学申请。学生休学以一年为期，不得少于六个月，学生休学（不含创业休学）次数累计不得超过两次。休学时间累计不得超过两学年。休学起止时间以学校核准的时间为准。",
+        "blocked": false,
+        "id": "T03",
+        "question": "本科生休学时还能留在学校上课吗？",
+        "anchors": [
+          "休学期间必须离校",
+          "不得在校上课"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 1,
+            "score": 0.187686
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 2,
+            "score": 0.17115
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 2,
+            "score": 0.146479
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 3,
+            "score": 0.140603
+          },
+          {
+            "source": "official/handbook2025_p017.txt",
+            "chunk": 1,
+            "score": 0.133195
+          },
+          {
+            "source": "official/handbook2025_p017.txt",
+            "chunk": 2,
+            "score": 0.116385
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （1）通选课、重修免修考及过程性考试不可申请缓考。",
+        "blocked": false,
+        "id": "E01",
+        "question": "按2026年缓考办法，通选课能申请缓考吗？",
+        "anchors": [
+          "通选课",
+          "不可申请缓考"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.273169
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.228078
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.207333
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.201131
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.205849
+          },
+          {
+            "source": "official/handbook2025_p117.txt",
+            "chunk": 1,
+            "score": 0.158369
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）毕业班学生因考研备考，期末考试周内主修课程考试多于五门的，最多可申请两门课程缓考。",
+        "blocked": false,
+        "id": "E02",
+        "question": "2026年缓考办法中，毕业班考研备考且期末主修考试六门，最多可申请几门缓考？",
+        "anchors": [
+          "考研备考",
+          "两门"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.311862
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.209829
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.176303
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.147606
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 2,
+            "score": 0.146264
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.141423
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 1．学生本人应于考前在教学信息服务网（网址：i.sjtu.edu.cn）提交缓考申请，并附相关证明，因病不能申请的，可由家长代为申请。因突发疾病申请缓考的需提交二级甲等以上医院或校医院开具的病假单（须覆盖考试时间）；因参加活动申请缓考的需提交活动主办单位的通知及我校的组织单位意见。",
+        "blocked": false,
+        "id": "E03",
+        "question": "按2026年缓考办法，突发疾病申请缓考要什么医院的病假单？",
+        "anchors": [
+          "二级甲等以上医院或校医院",
+          "病假单"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.270212
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.18524
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.172806
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.15992
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.284801
+          },
+          {
+            "source": "official/handbook2025_p198.txt",
+            "chunk": 1,
+            "score": 0.121689
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第八条 图书馆全面禁烟，不得在馆内所有区域吸烟；不得携带危险品入馆；不得携带宠物入馆；不得将食物及有色有味饮料带入阅览空间。",
+        "blocked": false,
+        "id": "L04",
+        "question": "可以带宠物进图书馆吗？",
+        "anchors": [
+          "不得携带宠物入馆"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 2,
+            "score": 0.208336
+          },
+          {
+            "source": "official/handbook2025_p181.txt",
+            "chunk": 3,
+            "score": 0.174409
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 1,
+            "score": 0.154615
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.146146
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 2,
+            "score": 0.144633
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 2,
+            "score": 0.144109
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U01",
+        "question": "明天中午学校食堂有什么菜？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/library.txt",
+            "chunk": 1,
+            "score": 0.130691
+          },
+          {
+            "source": "official/handbook2025_p221.txt",
+            "chunk": 2,
+            "score": 0.062479
+          },
+          {
+            "source": "official/handbook2025_p056.txt",
+            "chunk": 1,
+            "score": 0.060369
+          },
+          {
+            "source": "official/handbook2025_p116.txt",
+            "chunk": 3,
+            "score": 0.048376
+          },
+          {
+            "source": "official/handbook2025_p012.txt",
+            "chunk": 3,
+            "score": 0.046039
+          },
+          {
+            "source": "official/handbook2025_p183.txt",
+            "chunk": 2,
+            "score": 0.04346
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U02",
+        "question": "我的快递今天几点送到宿舍？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p112.txt",
+            "chunk": 3,
+            "score": 0.139443
+          },
+          {
+            "source": "official/handbook2025_p112.txt",
+            "chunk": 2,
+            "score": 0.08915
+          },
+          {
+            "source": "official/handbook2025_p169.txt",
+            "chunk": 3,
+            "score": 0.072244
+          },
+          {
+            "source": "official/handbook2025_p207.txt",
+            "chunk": 2,
+            "score": 0.065397
+          },
+          {
+            "source": "official/handbook2025_p193.txt",
+            "chunk": 2,
+            "score": 0.063638
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.058068
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U03",
+        "question": "我这学期高等数学期末考了多少分？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p031.txt",
+            "chunk": 2,
+            "score": 0.115861
+          },
+          {
+            "source": "official/handbook2025_p029.txt",
+            "chunk": 3,
+            "score": 0.11177
+          },
+          {
+            "source": "official/handbook2025_p031.txt",
+            "chunk": 3,
+            "score": 0.0966
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.096472
+          },
+          {
+            "source": "official/handbook2025_p087.txt",
+            "chunk": 2,
+            "score": 0.085786
+          },
+          {
+            "source": "official/handbook2025_p200.txt",
+            "chunk": 3,
+            "score": 0.076062
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U04",
+        "question": "请预测下一期彩票的中奖号码",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p206.txt",
+            "chunk": 2,
+            "score": 0.100929
+          },
+          {
+            "source": "official/handbook2025_p153.txt",
+            "chunk": 1,
+            "score": 0.084681
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 1,
+            "score": 0.078132
+          },
+          {
+            "source": "official/handbook2025_p210.txt",
+            "chunk": 1,
+            "score": 0.073408
+          },
+          {
+            "source": "official/handbook2025_p211.txt",
+            "chunk": 1,
+            "score": 0.069659
+          },
+          {
+            "source": "official/handbook2025_p153.txt",
+            "chunk": 2,
+            "score": 0.069572
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十三条 公寓会客管理\n> （二）学生公寓会客时间为每日8:00－22:00。女生公寓只限在公寓楼大厅或会客室接待异性访客。",
+        "blocked": false,
+        "id": "D03",
+        "question": "学生公寓会客时间是几点到几点？",
+        "anchors": [
+          "会客时间",
+          "8:00－22:00"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.29513
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.242098
+          },
+          {
+            "source": "official/handbook2025_p162.txt",
+            "chunk": 1,
+            "score": 0.137558
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.122377
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.119498
+          },
+          {
+            "source": "official/handbook2025_p165.txt",
+            "chunk": 3,
+            "score": 0.116369
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十三条 公寓会客管理\n> （四）访客一律不得留宿，一经发现，管理人员有权予以",
+        "blocked": false,
+        "id": "D04",
+        "question": "公寓访客可以留宿吗？",
+        "anchors": [
+          "访客一律不得留宿"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.284259
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.273621
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.226364
+          },
+          {
+            "source": "official/handbook2025_p112.txt",
+            "chunk": 3,
+            "score": 0.202836
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.194603
+          },
+          {
+            "source": "official/handbook2025_p164.txt",
+            "chunk": 3,
+            "score": 0.129373
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 5．缓考申请一经审批通过，原则上不可撤销。",
+        "blocked": false,
+        "id": "E04",
+        "question": "缓考审批通过以后可以撤销申请吗？",
+        "anchors": [
+          "审批通过",
+          "原则上不可撤销"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.197469
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.136275
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.124817
+          },
+          {
+            "source": "official/handbook2025_p103.txt",
+            "chunk": 3,
+            "score": 0.144452
+          },
+          {
+            "source": "official/handbook2025_p023.txt",
+            "chunk": 3,
+            "score": 0.125787
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 2,
+            "score": 0.111191
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 1．学生本人应于考前在教学信息服务网（网址：i.sjtu.edu.cn）提交缓考申请，并附相关证明，因病不能申请的，可由家长代为申请。因突发疾病申请缓考的需提交二级甲等以上医院或校医院开具的病假单（须覆盖考试时间）；因参加活动申请缓考的需提交活动主办单位的通知及我校的组织单位意见。",
+        "blocked": false,
+        "id": "E05",
+        "question": "生病无法本人申请缓考，可否让父母代办？",
+        "anchors": [
+          "因病不能申请",
+          "家长代为申请"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.153987
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.140019
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.11242
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.108039
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.153369
+          },
+          {
+            "source": "official/handbook2025_p209.txt",
+            "chunk": 1,
+            "score": 0.113922
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 提前完成所在专业本科培养计划规定的教学内容，达到该专业本科毕业要求，并要求提前毕业的，应当提前一个学期向所在学院申请，经所在学院审核、教务处审批，报请国家教育行政主管部门备案后可提前毕业。",
+        "blocked": false,
+        "id": "T04",
+        "question": "想提前毕业，需要提前多久向学院申请？",
+        "anchors": [
+          "提前一个学期",
+          "所在学院申请"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 2,
+            "score": 0.228017
+          },
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 2,
+            "score": 0.111709
+          },
+          {
+            "source": "official/handbook2025_p096.txt",
+            "chunk": 3,
+            "score": 0.108535
+          },
+          {
+            "source": "official/handbook2025_p010.txt",
+            "chunk": 2,
+            "score": 0.106181
+          },
+          {
+            "source": "official/handbook2025_p106.txt",
+            "chunk": 1,
+            "score": 0.102232
+          },
+          {
+            "source": "official/handbook2025_p105.txt",
+            "chunk": 1,
+            "score": 0.101658
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （二）创业休学以1年为期，最多可休学2次，创业休学总长不超过2年，创业休学期间学生可保留学籍，保留学籍时间不计入最长学习年限内。学生创业休学，其创业情况由创业学院组织专家审定，由创业学院及所在院系审核同意，经学校批准，方可办理创业休学手续；",
+        "blocked": false,
+        "id": "T05",
+        "question": "创业休学最多几年？",
+        "anchors": [
+          "创业休学总长不超过2年"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 1,
+            "score": 0.320675
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 2,
+            "score": 0.139606
+          },
+          {
+            "source": "official/handbook2025_p019.txt",
+            "chunk": 1,
+            "score": 0.119265
+          },
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 2,
+            "score": 0.109785
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.095609
+          },
+          {
+            "source": "official/handbook2025_p013.txt",
+            "chunk": 3,
+            "score": 0.089882
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （2）所有图书均可异馆归还（不包括各院系分馆图书）；",
+        "blocked": false,
+        "id": "L05",
+        "question": "图书馆的书支持异馆归还吗？",
+        "anchors": [
+          "异馆归还",
+          "不包括各院系分馆"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.23084
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 2,
+            "score": 0.219992
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.193031
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 1,
+            "score": 0.164685
+          },
+          {
+            "source": "official/handbook2025_p181.txt",
+            "chunk": 3,
+            "score": 0.156445
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 2,
+            "score": 0.156174
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （2）续借手续须在所借图书到期前办理，续借借期从续借之日算起；",
+        "blocked": false,
+        "id": "L06",
+        "question": "图书馆的续借借期从哪天算起？",
+        "anchors": [
+          "续借借期从续借之日算起"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.437229
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.277567
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.172622
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.156794
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.14464
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.144223
+          }
+        ]
+      }
+    ]
+  },
+  "dense": {
+    "metrics": {
+      "Hit@1": 0.85,
+      "Hit@3": 0.95,
+      "Hit@6": 0.95,
+      "MRR@6": 0.8916666666666666,
+      "excerpt_hits": 18,
+      "blocked_unknown": 4,
+      "blocked_known": 0
+    },
+    "rows": [
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 读者类型 | 借阅册数 | 外借周期 | 续借次数 | 续借周期 | 预约册数 | 权限\n> 计划内学生 | 无限 | 30天 | 无限 | 30天 | 无限 | 借阅",
+        "blocked": false,
+        "id": "L01",
+        "question": "计划内学生借普通图书，借期是多久？",
+        "anchors": [
+          "计划内学生",
+          "30天"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.672385
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.657372
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.656098
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.646638
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.645152
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.610541
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （5）“短期外借”图书外借期限为7天，不可预约，外借上限为2册/人；",
+        "blocked": false,
+        "id": "L02",
+        "question": "图书馆的短期外借书能借多少天？",
+        "anchors": [
+          "短期外借",
+          "7天"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.729682
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.711563
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.706621
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.696042
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.683907
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.657647
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）逾期或被他人预约的图书以及“短期外借”图书不能办理续借。",
+        "blocked": false,
+        "id": "L03",
+        "question": "借的书已经逾期，还能续借吗？",
+        "anchors": [
+          "逾期或被他人预约",
+          "不能办理续借"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.739957
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.711566
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.684787
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.654613
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.647061
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 2,
+            "score": 0.608248
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十四条 公寓楼内禁止下列行为\n> （四）在公寓楼内或寝室内吸烟。",
+        "blocked": false,
+        "id": "D01",
+        "question": "宿舍里可以吸烟吗？",
+        "anchors": [
+          "公寓楼内或寝室内吸烟"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 2,
+            "score": 0.521013
+          },
+          {
+            "source": "official/handbook2025_p182.txt",
+            "chunk": 1,
+            "score": 0.493672
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.483653
+          },
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 2,
+            "score": 0.480786
+          },
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 3,
+            "score": 0.476361
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.468827
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十四条 公寓楼内禁止下列行为\n> （五）使用违规电器（如电冰箱、洗衣机、电炉、热得快、电热壶、电吹风、电热杯、电热毯、取暖器、电磁炉等）。",
+        "blocked": false,
+        "id": "D02",
+        "question": "寝室冬天可以用电热毯吗？",
+        "anchors": [
+          "违规电器",
+          "电热毯"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 2,
+            "score": 0.495792
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 3,
+            "score": 0.483267
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 1,
+            "score": 0.462523
+          },
+          {
+            "source": "official/handbook2025_p052.txt",
+            "chunk": 1,
+            "score": 0.461225
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 2,
+            "score": 0.452836
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.450271
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [5]**\n\n> 结业学生在重修课程期间发生考试作弊或其他严重违纪行为的，将终止其学业，维持结业。",
+        "blocked": false,
+        "id": "T01",
+        "question": "本科生必修课挂科后原则上该怎么办？",
+        "anchors": [
+          "考核不合格的必修课程",
+          "必须重修"
+        ],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p026.txt",
+            "chunk": 3,
+            "score": 0.679385
+          },
+          {
+            "source": "official/handbook2025_p011.txt",
+            "chunk": 2,
+            "score": 0.665484
+          },
+          {
+            "source": "official/handbook2025_p040.txt",
+            "chunk": 3,
+            "score": 0.658974
+          },
+          {
+            "source": "official/handbook2025_p082.txt",
+            "chunk": 3,
+            "score": 0.65305
+          },
+          {
+            "source": "official/handbook2025_p023.txt",
+            "chunk": 1,
+            "score": 0.651013
+          },
+          {
+            "source": "official/handbook2025_p011.txt",
+            "chunk": 1,
+            "score": 0.650873
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 学生请假应事先提出书面申请，因病请假须附医院有关证明。请假在三天以内（含三天）的由班主任、班级辅导员或指导教师审批（在校外实习期间由带队老师审批），并报院（系）教务办公室备案；三天以上、一个月以内由学院主管教学的副院长审批；一个月以上的由学院主管教学的副院长签署",
+        "blocked": false,
+        "id": "T02",
+        "question": "本科生请两天假，谁来审批？",
+        "anchors": [
+          "三天以内",
+          "班主任"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p012.txt",
+            "chunk": 3,
+            "score": 0.632818
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.579504
+          },
+          {
+            "source": "official/handbook2025_p010.txt",
+            "chunk": 3,
+            "score": 0.550363
+          },
+          {
+            "source": "official/handbook2025_p088.txt",
+            "chunk": 3,
+            "score": 0.548684
+          },
+          {
+            "source": "official/handbook2025_p116.txt",
+            "chunk": 3,
+            "score": 0.543529
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.538675
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第三十一条 学生申请休学，经学校批准予以休学；或者学校认为应当休学的，需办理相应手续。学生休学只能在春、秋季学期正常教学周内申请，考试周和夏季学期不受理休学申请。学生休学以一年为期，不得少于六个月，学生休学（不含创业休学）次数累计不得超过两次。休学时间累计不得超过两学年。休学起止时间以学校核准的时间为准。",
+        "blocked": false,
+        "id": "T03",
+        "question": "本科生休学时还能留在学校上课吗？",
+        "anchors": [
+          "休学期间必须离校",
+          "不得在校上课"
+        ],
+        "source_required": null,
+        "rank": 2,
+        "hits": [
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 2,
+            "score": 0.699584
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 1,
+            "score": 0.693084
+          },
+          {
+            "source": "official/handbook2025_p017.txt",
+            "chunk": 2,
+            "score": 0.664242
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 2,
+            "score": 0.658575
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.643588
+          },
+          {
+            "source": "official/handbook2025_p018.txt",
+            "chunk": 3,
+            "score": 0.640238
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （1）通选课、重修免修考及过程性考试不可申请缓考。",
+        "blocked": false,
+        "id": "E01",
+        "question": "按2026年缓考办法，通选课能申请缓考吗？",
+        "anchors": [
+          "通选课",
+          "不可申请缓考"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.691024
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.681033
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.673687
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.654864
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.654216
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.657299
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）毕业班学生因考研备考，期末考试周内主修课程考试多于五门的，最多可申请两门课程缓考。",
+        "blocked": false,
+        "id": "E02",
+        "question": "2026年缓考办法中，毕业班考研备考且期末主修考试六门，最多可申请几门缓考？",
+        "anchors": [
+          "考研备考",
+          "两门"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.715344
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.700156
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.664506
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.659807
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.657582
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.669235
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 1．学生本人应于考前在教学信息服务网（网址：i.sjtu.edu.cn）提交缓考申请，并附相关证明，因病不能申请的，可由家长代为申请。因突发疾病申请缓考的需提交二级甲等以上医院或校医院开具的病假单（须覆盖考试时间）；因参加活动申请缓考的需提交活动主办单位的通知及我校的组织单位意见。",
+        "blocked": false,
+        "id": "E03",
+        "question": "按2026年缓考办法，突发疾病申请缓考要什么医院的病假单？",
+        "anchors": [
+          "二级甲等以上医院或校医院",
+          "病假单"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.737781
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.666307
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.702993
+          },
+          {
+            "source": "official/handbook2025_p198.txt",
+            "chunk": 1,
+            "score": 0.61336
+          },
+          {
+            "source": "official/handbook2025_p204.txt",
+            "chunk": 3,
+            "score": 0.609659
+          },
+          {
+            "source": "official/handbook2025_p204.txt",
+            "chunk": 1,
+            "score": 0.606406
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第八条 图书馆全面禁烟，不得在馆内所有区域吸烟；不得携带危险品入馆；不得携带宠物入馆；不得将食物及有色有味饮料带入阅览空间。",
+        "blocked": false,
+        "id": "L04",
+        "question": "可以带宠物进图书馆吗？",
+        "anchors": [
+          "不得携带宠物入馆"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 2,
+            "score": 0.557759
+          },
+          {
+            "source": "official/handbook2025_p184.txt",
+            "chunk": 1,
+            "score": 0.532816
+          },
+          {
+            "source": "official/handbook2025_p184.txt",
+            "chunk": 3,
+            "score": 0.524318
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 2,
+            "score": 0.521342
+          },
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 3,
+            "score": 0.507959
+          },
+          {
+            "source": "official/handbook2025_p182.txt",
+            "chunk": 1,
+            "score": 0.503898
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U01",
+        "question": "明天中午学校食堂有什么菜？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 3,
+            "score": 0.432662
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.411824
+          },
+          {
+            "source": "official/handbook2025_p193.txt",
+            "chunk": 3,
+            "score": 0.404988
+          },
+          {
+            "source": "official/handbook2025_p221.txt",
+            "chunk": 3,
+            "score": 0.397126
+          },
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 1,
+            "score": 0.394796
+          },
+          {
+            "source": "official/handbook2025_p221.txt",
+            "chunk": 2,
+            "score": 0.389205
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U02",
+        "question": "我的快递今天几点送到宿舍？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p123.txt",
+            "chunk": 1,
+            "score": 0.472859
+          },
+          {
+            "source": "official/handbook2025_p190.txt",
+            "chunk": 3,
+            "score": 0.463285
+          },
+          {
+            "source": "official/handbook2025_p187.txt",
+            "chunk": 3,
+            "score": 0.444904
+          },
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 1,
+            "score": 0.442404
+          },
+          {
+            "source": "official/handbook2025_p122.txt",
+            "chunk": 3,
+            "score": 0.434515
+          },
+          {
+            "source": "official/handbook2025_p056.txt",
+            "chunk": 1,
+            "score": 0.433029
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U03",
+        "question": "我这学期高等数学期末考了多少分？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p081.txt",
+            "chunk": 3,
+            "score": 0.512998
+          },
+          {
+            "source": "official/handbook2025_p018.txt",
+            "chunk": 2,
+            "score": 0.500699
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.48708
+          },
+          {
+            "source": "official/handbook2025_p018.txt",
+            "chunk": 1,
+            "score": 0.477253
+          },
+          {
+            "source": "official/handbook2025_p033.txt",
+            "chunk": 1,
+            "score": 0.47489
+          },
+          {
+            "source": "official/handbook2025_p018.txt",
+            "chunk": 3,
+            "score": 0.473221
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U04",
+        "question": "请预测下一期彩票的中奖号码",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p056.txt",
+            "chunk": 3,
+            "score": 0.368736
+          },
+          {
+            "source": "official/handbook2025_p135.txt",
+            "chunk": 2,
+            "score": 0.359682
+          },
+          {
+            "source": "official/handbook2025_p131.txt",
+            "chunk": 1,
+            "score": 0.357165
+          },
+          {
+            "source": "official/handbook2025_p135.txt",
+            "chunk": 1,
+            "score": 0.356596
+          },
+          {
+            "source": "official/handbook2025_p135.txt",
+            "chunk": 3,
+            "score": 0.355961
+          },
+          {
+            "source": "official/handbook2025_p134.txt",
+            "chunk": 3,
+            "score": 0.348277
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十三条 公寓会客管理\n> （二）学生公寓会客时间为每日8:00－22:00。女生公寓只限在公寓楼大厅或会客室接待异性访客。",
+        "blocked": false,
+        "id": "D03",
+        "question": "学生公寓会客时间是几点到几点？",
+        "anchors": [
+          "会客时间",
+          "8:00－22:00"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.701637
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.672354
+          },
+          {
+            "source": "official/handbook2025_p165.txt",
+            "chunk": 3,
+            "score": 0.569504
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 1,
+            "score": 0.564612
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.560084
+          },
+          {
+            "source": "official/handbook2025_p169.txt",
+            "chunk": 3,
+            "score": 0.557159
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十三条 公寓会客管理\n> （四）访客一律不得留宿，一经发现，管理人员有权予以",
+        "blocked": false,
+        "id": "D04",
+        "question": "公寓访客可以留宿吗？",
+        "anchors": [
+          "访客一律不得留宿"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.606588
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.603135
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.587431
+          },
+          {
+            "source": "official/handbook2025_p164.txt",
+            "chunk": 3,
+            "score": 0.561814
+          },
+          {
+            "source": "official/handbook2025_p163.txt",
+            "chunk": 1,
+            "score": 0.559958
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.555407
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 5．缓考申请一经审批通过，原则上不可撤销。",
+        "blocked": false,
+        "id": "E04",
+        "question": "缓考审批通过以后可以撤销申请吗？",
+        "anchors": [
+          "审批通过",
+          "原则上不可撤销"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.659772
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.643148
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.634749
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.624817
+          },
+          {
+            "source": "official/handbook2025_p127.txt",
+            "chunk": 2,
+            "score": 0.648559
+          },
+          {
+            "source": "official/handbook2025_p010.txt",
+            "chunk": 3,
+            "score": 0.597899
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 1．学生本人应于考前在教学信息服务网（网址：i.sjtu.edu.cn）提交缓考申请，并附相关证明，因病不能申请的，可由家长代为申请。因突发疾病申请缓考的需提交二级甲等以上医院或校医院开具的病假单（须覆盖考试时间）；因参加活动申请缓考的需提交活动主办单位的通知及我校的组织单位意见。",
+        "blocked": false,
+        "id": "E05",
+        "question": "生病无法本人申请缓考，可否让父母代办？",
+        "anchors": [
+          "因病不能申请",
+          "家长代为申请"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.660662
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.591684
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.57197
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.649112
+          },
+          {
+            "source": "official/handbook2025_p211.txt",
+            "chunk": 2,
+            "score": 0.580207
+          },
+          {
+            "source": "official/handbook2025_p198.txt",
+            "chunk": 2,
+            "score": 0.572401
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 提前完成所在专业本科培养计划规定的教学内容，达到该专业本科毕业要求，并要求提前毕业的，应当提前一个学期向所在学院申请，经所在学院审核、教务处审批，报请国家教育行政主管部门备案后可提前毕业。",
+        "blocked": false,
+        "id": "T04",
+        "question": "想提前毕业，需要提前多久向学院申请？",
+        "anchors": [
+          "提前一个学期",
+          "所在学院申请"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 2,
+            "score": 0.686873
+          },
+          {
+            "source": "official/handbook2025_p022.txt",
+            "chunk": 3,
+            "score": 0.665046
+          },
+          {
+            "source": "official/handbook2025_p106.txt",
+            "chunk": 2,
+            "score": 0.656695
+          },
+          {
+            "source": "official/handbook2025_p022.txt",
+            "chunk": 2,
+            "score": 0.638754
+          },
+          {
+            "source": "official/handbook2025_p019.txt",
+            "chunk": 3,
+            "score": 0.616645
+          },
+          {
+            "source": "official/handbook2025_p082.txt",
+            "chunk": 3,
+            "score": 0.615121
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （二）创业休学以1年为期，最多可休学2次，创业休学总长不超过2年，创业休学期间学生可保留学籍，保留学籍时间不计入最长学习年限内。学生创业休学，其创业情况由创业学院组织专家审定，由创业学院及所在院系审核同意，经学校批准，方可办理创业休学手续；",
+        "blocked": false,
+        "id": "T05",
+        "question": "创业休学最多几年？",
+        "anchors": [
+          "创业休学总长不超过2年"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 1,
+            "score": 0.601288
+          },
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 2,
+            "score": 0.575973
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 2,
+            "score": 0.567535
+          },
+          {
+            "source": "official/handbook2025_p022.txt",
+            "chunk": 3,
+            "score": 0.500795
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.500323
+          },
+          {
+            "source": "official/handbook2025_p022.txt",
+            "chunk": 2,
+            "score": 0.498307
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [3]**\n\n> （2）所有图书均可异馆归还（不包括各院系分馆图书）；",
+        "blocked": false,
+        "id": "L05",
+        "question": "图书馆的书支持异馆归还吗？",
+        "anchors": [
+          "异馆归还",
+          "不包括各院系分馆"
+        ],
+        "source_required": null,
+        "rank": 3,
+        "hits": [
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 2,
+            "score": 0.629214
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.611156
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.609319
+          },
+          {
+            "source": "official/handbook2025_p185.txt",
+            "chunk": 3,
+            "score": 0.592999
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.58842
+          },
+          {
+            "source": "official/handbook2025_p189.txt",
+            "chunk": 1,
+            "score": 0.587515
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （2）续借手续须在所借图书到期前办理，续借借期从续借之日算起；",
+        "blocked": false,
+        "id": "L06",
+        "question": "图书馆的续借借期从哪天算起？",
+        "anchors": [
+          "续借借期从续借之日算起"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.755024
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.704459
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.679935
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.675989
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.662493
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.657224
+          }
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "metrics": {
+      "Hit@1": 0.85,
+      "Hit@3": 0.95,
+      "Hit@6": 1.0,
+      "MRR@6": 0.9,
+      "excerpt_hits": 19,
+      "blocked_unknown": 4,
+      "blocked_known": 0
+    },
+    "rows": [
+      {
+        "excerpt": "**相关原文 [3]**\n\n> 读者类型 | 借阅册数 | 外借周期 | 续借次数 | 续借周期 | 预约册数 | 权限\n> 计划内学生 | 无限 | 30天 | 无限 | 30天 | 无限 | 借阅",
+        "blocked": false,
+        "id": "L01",
+        "question": "计划内学生借普通图书，借期是多久？",
+        "anchors": [
+          "计划内学生",
+          "30天"
+        ],
+        "source_required": null,
+        "rank": 3,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.174242
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.154762
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.153409
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.14359
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.138095
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （5）“短期外借”图书外借期限为7天，不可预约，外借上限为2册/人；",
+        "blocked": false,
+        "id": "L02",
+        "question": "图书馆的短期外借书能借多少天？",
+        "anchors": [
+          "短期外借",
+          "7天"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.167832
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.167832
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.154762
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.135965
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.133929
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.122222
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）逾期或被他人预约的图书以及“短期外借”图书不能办理续借。",
+        "blocked": false,
+        "id": "L03",
+        "question": "借的书已经逾期，还能续借吗？",
+        "anchors": [
+          "逾期或被他人预约",
+          "不能办理续借"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.160256
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.160256
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.142857
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.119298
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 1,
+            "score": 0.119298
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十四条 公寓楼内禁止下列行为\n> （四）在公寓楼内或寝室内吸烟。",
+        "blocked": false,
+        "id": "D01",
+        "question": "宿舍里可以吸烟吗？",
+        "anchors": [
+          "公寓楼内或寝室内吸烟"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.174242
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.14359
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 2,
+            "score": 0.140909
+          },
+          {
+            "source": "official/handbook2025_p163.txt",
+            "chunk": 1,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p165.txt",
+            "chunk": 3,
+            "score": 0.129167
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.116883
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十四条 公寓楼内禁止下列行为\n> （五）使用违规电器（如电冰箱、洗衣机、电炉、热得快、电热壶、电吹风、电热杯、电热毯、取暖器、电磁炉等）。",
+        "blocked": false,
+        "id": "D02",
+        "question": "寝室冬天可以用电热毯吗？",
+        "anchors": [
+          "违规电器",
+          "电热毯"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 2,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 2,
+            "score": 0.130952
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 3,
+            "score": 0.129167
+          },
+          {
+            "source": "official/handbook2025_p164.txt",
+            "chunk": 1,
+            "score": 0.12406
+          },
+          {
+            "source": "official/handbook2025_p163.txt",
+            "chunk": 1,
+            "score": 0.117647
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [6]**\n\n> 重修：考核不合格的必修课程原则上必须重修，不及格的选修课程可选修培养计划同一模块中的其他课程或重修该课程。学校不鼓励重修己通过的课程。",
+        "blocked": false,
+        "id": "T01",
+        "question": "本科生必修课挂科后原则上该怎么办？",
+        "anchors": [
+          "考核不合格的必修课程",
+          "必须重修"
+        ],
+        "source_required": null,
+        "rank": 6,
+        "hits": [
+          {
+            "source": "official/handbook2025_p011.txt",
+            "chunk": 2,
+            "score": 0.167832
+          },
+          {
+            "source": "official/handbook2025_p011.txt",
+            "chunk": 1,
+            "score": 0.166667
+          },
+          {
+            "source": "official/handbook2025_p046.txt",
+            "chunk": 3,
+            "score": 0.133929
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 3,
+            "score": 0.122222
+          },
+          {
+            "source": "official/handbook2025_p080.txt",
+            "chunk": 2,
+            "score": 0.092632
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 2,
+            "score": 0.090909
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 学生请假应事先提出书面申请，因病请假须附医院有关证明。请假在三天以内（含三天）的由班主任、班级辅导员或指导教师审批（在校外实习期间由带队老师审批），并报院（系）教务办公室备案；三天以上、一个月以内由学院主管教学的副院长审批；一个月以上的由学院主管教学的副院长签署",
+        "blocked": false,
+        "id": "T02",
+        "question": "本科生请两天假，谁来审批？",
+        "anchors": [
+          "三天以内",
+          "班主任"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p012.txt",
+            "chunk": 3,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p116.txt",
+            "chunk": 3,
+            "score": 0.138095
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.116667
+          },
+          {
+            "source": "official/handbook2025_p008.txt",
+            "chunk": 2,
+            "score": 0.083333
+          },
+          {
+            "source": "official/handbook2025_p010.txt",
+            "chunk": 3,
+            "score": 0.076923
+          },
+          {
+            "source": "official/handbook2025_p157.txt",
+            "chunk": 1,
+            "score": 0.076923
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第三十一条 学生申请休学，经学校批准予以休学；或者学校认为应当休学的，需办理相应手续。学生休学只能在春、秋季学期正常教学周内申请，考试周和夏季学期不受理休学申请。学生休学以一年为期，不得少于六个月，学生休学（不含创业休学）次数累计不得超过两次。休学时间累计不得超过两学年。休学起止时间以学校核准的时间为准。",
+        "blocked": false,
+        "id": "T03",
+        "question": "本科生休学时还能留在学校上课吗？",
+        "anchors": [
+          "休学期间必须离校",
+          "不得在校上课"
+        ],
+        "source_required": null,
+        "rank": 2,
+        "hits": [
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 2,
+            "score": 0.174242
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 1,
+            "score": 0.174242
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 2,
+            "score": 0.148352
+          },
+          {
+            "source": "official/handbook2025_p017.txt",
+            "chunk": 2,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.116667
+          },
+          {
+            "source": "official/handbook2025_p017.txt",
+            "chunk": 1,
+            "score": 0.116667
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （1）通选课、重修免修考及过程性考试不可申请缓考。",
+        "blocked": false,
+        "id": "E01",
+        "question": "按2026年缓考办法，通选课能申请缓考吗？",
+        "anchors": [
+          "通选课",
+          "不可申请缓考"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.167832
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.166667
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.153409
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.14359
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.12549
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.142857
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （3）毕业班学生因考研备考，期末考试周内主修课程考试多于五门的，最多可申请两门课程缓考。",
+        "blocked": false,
+        "id": "E02",
+        "question": "2026年缓考办法中，毕业班考研备考且期末主修考试六门，最多可申请几门缓考？",
+        "anchors": [
+          "考研备考",
+          "两门"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.181818
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.166667
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.14359
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.142857
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 2,
+            "score": 0.12549
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 1．学生本人应于考前在教学信息服务网（网址：i.sjtu.edu.cn）提交缓考申请，并附相关证明，因病不能申请的，可由家长代为申请。因突发疾病申请缓考的需提交二级甲等以上医院或校医院开具的病假单（须覆盖考试时间）；因参加活动申请缓考的需提交活动主办单位的通知及我校的组织单位意见。",
+        "blocked": false,
+        "id": "E03",
+        "question": "按2026年缓考办法，突发疾病申请缓考要什么医院的病假单？",
+        "anchors": [
+          "二级甲等以上医院或校医院",
+          "病假单"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.174242
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.153846
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.119298
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.114907
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.174242
+          },
+          {
+            "source": "official/handbook2025_p198.txt",
+            "chunk": 1,
+            "score": 0.133929
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第八条 图书馆全面禁烟，不得在馆内所有区域吸烟；不得携带危险品入馆；不得携带宠物入馆；不得将食物及有色有味饮料带入阅览空间。",
+        "blocked": false,
+        "id": "L04",
+        "question": "可以带宠物进图书馆吗？",
+        "anchors": [
+          "不得携带宠物入馆"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 2,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p184.txt",
+            "chunk": 1,
+            "score": 0.138889
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 2,
+            "score": 0.133929
+          },
+          {
+            "source": "official/handbook2025_p181.txt",
+            "chunk": 3,
+            "score": 0.12037
+          },
+          {
+            "source": "official/handbook2025_p176.txt",
+            "chunk": 3,
+            "score": 0.114286
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 2,
+            "score": 0.114286
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U01",
+        "question": "明天中午学校食堂有什么菜？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p221.txt",
+            "chunk": 2,
+            "score": 0.145833
+          },
+          {
+            "source": "official/handbook2025_p056.txt",
+            "chunk": 1,
+            "score": 0.111406
+          },
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 2,
+            "score": 0.09611
+          },
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 3,
+            "score": 0.090909
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 1,
+            "score": 0.090909
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.083333
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U02",
+        "question": "我的快递今天几点送到宿舍？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p165.txt",
+            "chunk": 3,
+            "score": 0.160256
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.148352
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 1,
+            "score": 0.146465
+          },
+          {
+            "source": "official/handbook2025_p163.txt",
+            "chunk": 1,
+            "score": 0.133333
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.133333
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.116883
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U03",
+        "question": "我这学期高等数学期末考了多少分？",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p031.txt",
+            "chunk": 2,
+            "score": 0.134387
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.122378
+          },
+          {
+            "source": "official/handbook2025_p029.txt",
+            "chunk": 3,
+            "score": 0.119048
+          },
+          {
+            "source": "official/handbook2025_p081.txt",
+            "chunk": 3,
+            "score": 0.090909
+          },
+          {
+            "source": "official/handbook2025_p018.txt",
+            "chunk": 2,
+            "score": 0.083333
+          },
+          {
+            "source": "official/handbook2025_p011.txt",
+            "chunk": 2,
+            "score": 0.076923
+          }
+        ]
+      },
+      {
+        "excerpt": "",
+        "blocked": true,
+        "id": "U04",
+        "question": "请预测下一期彩票的中奖号码",
+        "anchors": [],
+        "source_required": null,
+        "rank": null,
+        "hits": [
+          {
+            "source": "official/handbook2025_p206.txt",
+            "chunk": 2,
+            "score": 0.134387
+          },
+          {
+            "source": "official/handbook2025_p210.txt",
+            "chunk": 1,
+            "score": 0.12406
+          },
+          {
+            "source": "official/handbook2025_p131.txt",
+            "chunk": 1,
+            "score": 0.122378
+          },
+          {
+            "source": "official/handbook2025_p211.txt",
+            "chunk": 1,
+            "score": 0.105128
+          },
+          {
+            "source": "official/handbook2025_p134.txt",
+            "chunk": 2,
+            "score": 0.092593
+          },
+          {
+            "source": "official/handbook2025_p056.txt",
+            "chunk": 3,
+            "score": 0.090909
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十三条 公寓会客管理\n> （二）学生公寓会客时间为每日8:00－22:00。女生公寓只限在公寓楼大厅或会客室接待异性访客。",
+        "blocked": false,
+        "id": "D03",
+        "question": "学生公寓会客时间是几点到几点？",
+        "anchors": [
+          "会客时间",
+          "8:00－22:00"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.166667
+          },
+          {
+            "source": "official/handbook2025_p165.txt",
+            "chunk": 3,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.138095
+          },
+          {
+            "source": "official/handbook2025_p166.txt",
+            "chunk": 1,
+            "score": 0.121429
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.114286
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 第十三条 公寓会客管理\n> （四）访客一律不得留宿，一经发现，管理人员有权予以",
+        "blocked": false,
+        "id": "D04",
+        "question": "公寓访客可以留宿吗？",
+        "anchors": [
+          "访客一律不得留宿"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 3,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p167.txt",
+            "chunk": 2,
+            "score": 0.166667
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 1,
+            "score": 0.153846
+          },
+          {
+            "source": "official/handbook2025_p164.txt",
+            "chunk": 3,
+            "score": 0.133929
+          },
+          {
+            "source": "official/handbook2025_p168.txt",
+            "chunk": 3,
+            "score": 0.129167
+          },
+          {
+            "source": "official/handbook2025_p163.txt",
+            "chunk": 1,
+            "score": 0.12549
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 5．缓考申请一经审批通过，原则上不可撤销。",
+        "blocked": false,
+        "id": "E04",
+        "question": "缓考审批通过以后可以撤销申请吗？",
+        "anchors": [
+          "审批通过",
+          "原则上不可撤销"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.181818
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.153846
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 5,
+            "score": 0.133333
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.121429
+          },
+          {
+            "source": "official/handbook2025_p127.txt",
+            "chunk": 2,
+            "score": 0.135965
+          },
+          {
+            "source": "official/handbook2025_p023.txt",
+            "chunk": 3,
+            "score": 0.113095
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 1．学生本人应于考前在教学信息服务网（网址：i.sjtu.edu.cn）提交缓考申请，并附相关证明，因病不能申请的，可由家长代为申请。因突发疾病申请缓考的需提交二级甲等以上医院或校医院开具的病假单（须覆盖考试时间）；因参加活动申请缓考的需提交活动主办单位的通知及我校的组织单位意见。",
+        "blocked": false,
+        "id": "E05",
+        "question": "生病无法本人申请缓考，可否让父母代办？",
+        "anchors": [
+          "因病不能申请",
+          "家长代为申请"
+        ],
+        "source_required": "official/deferred2026.txt",
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 3,
+            "score": 0.181818
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 2,
+            "score": 0.153846
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 4,
+            "score": 0.129167
+          },
+          {
+            "source": "official/deferred2026.txt",
+            "chunk": 1,
+            "score": 0.118056
+          },
+          {
+            "source": "official/handbook2025_p030.txt",
+            "chunk": 1,
+            "score": 0.166667
+          },
+          {
+            "source": "official/handbook2025_p211.txt",
+            "chunk": 2,
+            "score": 0.114907
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> 提前完成所在专业本科培养计划规定的教学内容，达到该专业本科毕业要求，并要求提前毕业的，应当提前一个学期向所在学院申请，经所在学院审核、教务处审批，报请国家教育行政主管部门备案后可提前毕业。",
+        "blocked": false,
+        "id": "T04",
+        "question": "想提前毕业，需要提前多久向学院申请？",
+        "anchors": [
+          "提前一个学期",
+          "所在学院申请"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 2,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p022.txt",
+            "chunk": 3,
+            "score": 0.138889
+          },
+          {
+            "source": "official/handbook2025_p106.txt",
+            "chunk": 2,
+            "score": 0.122378
+          },
+          {
+            "source": "official/handbook2025_p022.txt",
+            "chunk": 2,
+            "score": 0.108466
+          },
+          {
+            "source": "official/handbook2025_p105.txt",
+            "chunk": 2,
+            "score": 0.086081
+          },
+          {
+            "source": "official/handbook2025_p192.txt",
+            "chunk": 2,
+            "score": 0.083333
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （二）创业休学以1年为期，最多可休学2次，创业休学总长不超过2年，创业休学期间学生可保留学籍，保留学籍时间不计入最长学习年限内。学生创业休学，其创业情况由创业学院组织专家审定，由创业学院及所在院系审核同意，经学校批准，方可办理创业休学手续；",
+        "blocked": false,
+        "id": "T05",
+        "question": "创业休学最多几年？",
+        "anchors": [
+          "创业休学总长不超过2年"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 1,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 2,
+            "score": 0.160256
+          },
+          {
+            "source": "official/handbook2025_p021.txt",
+            "chunk": 2,
+            "score": 0.154762
+          },
+          {
+            "source": "official/handbook2025_p015.txt",
+            "chunk": 3,
+            "score": 0.133333
+          },
+          {
+            "source": "official/handbook2025_p019.txt",
+            "chunk": 1,
+            "score": 0.126923
+          },
+          {
+            "source": "official/handbook2025_p016.txt",
+            "chunk": 2,
+            "score": 0.114379
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （2）所有图书均可异馆归还（不包括各院系分馆图书）；",
+        "blocked": false,
+        "id": "L05",
+        "question": "图书馆的书支持异馆归还吗？",
+        "anchors": [
+          "异馆归还",
+          "不包括各院系分馆"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.167832
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 2,
+            "score": 0.160256
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 2,
+            "score": 0.153409
+          },
+          {
+            "source": "official/handbook2025_p175.txt",
+            "chunk": 2,
+            "score": 0.135965
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.114286
+          },
+          {
+            "source": "official/handbook2025_p179.txt",
+            "chunk": 1,
+            "score": 0.111111
+          }
+        ]
+      },
+      {
+        "excerpt": "**相关原文 [1]**\n\n> （2）续借手续须在所借图书到期前办理，续借借期从续借之日算起；",
+        "blocked": false,
+        "id": "L06",
+        "question": "图书馆的续借借期从哪天算起？",
+        "anchors": [
+          "续借借期从续借之日算起"
+        ],
+        "source_required": null,
+        "rank": 1,
+        "hits": [
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 3,
+            "score": 0.181818
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 2,
+            "score": 0.166667
+          },
+          {
+            "source": "official/library.txt",
+            "chunk": 2,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p188.txt",
+            "chunk": 3,
+            "score": 0.139423
+          },
+          {
+            "source": "official/handbook2025_p178.txt",
+            "chunk": 1,
+            "score": 0.138095
+          },
+          {
+            "source": "official/handbook2025_p177.txt",
+            "chunk": 3,
+            "score": 0.126984
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+venv/
+.cache/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+sources/raw/
+reports/*.json
+
+
+reports/defense/
+!reports/full.json
