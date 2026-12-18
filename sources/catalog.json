@@ -1,0 +1,27 @@
+[
+  {
+    "id": "handbook2025",
+    "title": "上海交通大学2025年学生手册",
+    "url": "https://sais.sjtu.edu.cn/upload/file/20250905/20250905110034.pdf",
+    "suffix": "pdf",
+    "downloaded_on": "2026-10-31",
+    "snapshot": "sources/raw/handbook2025.pdf"
+  },
+  {
+    "id": "library",
+    "title": "上海交通大学图书馆新生指南",
+    "url": "https://www.lib.sjtu.edu.cn/fresh/xinsheng.html",
+    "suffix": "html",
+    "downloaded_on": "2026-10-31",
+    "snapshot": "sources/raw/library.html"
+  },
+  {
+    "id": "deferred2026",
+    "title": "本科生缓考管理办法（2026-09-01起执行）",
+    "url": "https://jwc.sjtu.edu.cn/info/3801/127801.htm",
+    "suffix": "html",
+    "selector": "#vsb_content",
+    "downloaded_on": "2026-10-31",
+    "snapshot": "sources/raw/deferred2026.html"
+  }
+]
